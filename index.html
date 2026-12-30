@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>산타카리나 고화질 - 영상 테스트</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #0b0f19;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 14px;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 460px;
+      background: #111827;
+      border: 1px solid #1f2937;
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 18px;
+    }
+    p {
+      margin: 0 0 14px;
+      font-size: 13px;
+      color: #9ca3af;
+    }
+    video {
+      width: 100%;
+      max-height: 72vh;
+      border-radius: 12px;
+      background: #000;
+      display: block;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .btn:hover { background: #1d4ed8; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>산타카리나 고화질 (GitHub 자동 업로드 테스트)</h1>
+    <p>10.2 MB · 호스팅 연결 시 웹/폰에서 바로 재생됩니다</p>
+    <video controls autoplay loop muted playsinline>
+      <source src="./santa-karina.mp4" type="video/mp4" />
+      브라우저에서 영상을 재생할 수 없습니다.
+    </video>
+    <a class="btn" href="./santa-karina.mp4" download="산타카리나 고화질.mp4">영상 파일 다운로드</a>
+  </div>
+</body>
+</html>
